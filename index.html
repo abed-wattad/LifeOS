@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>LifeOS - Cloud Tasks</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>LifeOS 🧠</h1>
+  <h3>Synced across all devices</h3>
+
+  <div class="auth">
+    <button id="loginBtn">Login with Google</button>
+    <button id="logoutBtn" class="danger" style="display:none;">Logout</button>
+    <p id="userInfo" class="muted"></p>
+  </div>
+
+  <div id="app" style="display:none;">
+    <div class="form">
+      <input type="text" id="taskInput" placeholder="Enter new achievement..." />
+      <input type="datetime-local" id="startTime" />
+      <input type="datetime-local" id="endTime" />
+
+      <select id="priority">
+        <option value="Low">Low Priority</option>
+        <option value="Medium">Medium Priority</option>
+        <option value="High">High Priority</option>
+      </select>
+
+      <button id="addBtn">Add Task</button>
+    </div>
+
+    <div id="taskList"></div>
+  </div>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
